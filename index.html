@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>XatsLand — Minecraft Java &amp; Bedrock Server</title>
+<meta name="description" content="Join XatsLand, a Minecraft server for Java and Bedrock inspired by classic xat.com. Explore the new world of XatLandia beneath the rings of Saturn.">
+<meta name="theme-color" content="#090d20">
+<meta property="og:title" content="XatsLand — Meet under Saturn">
+<meta property="og:description" content="A new Minecraft world for Java and Bedrock players. Join XatsLand and explore XatLandia.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://charlesanthonyleone.github.io/xatsland/assets/bay.png">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preload" href="assets/pixelify.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<header class="header">
+ <div class="wrap nav">
+  <a class="brand" href="#top" aria-label="XatsLand home"><img src="assets/saturn.png" width="44" height="32" alt=""><span>XATS<span class="gold">LAND</span></span></a>
+  <nav class="desktop-nav" aria-label="Main navigation">
+   <a href="#world">The World</a><a href="#ship">Spawn Ship</a><a href="#portals">Portals</a><a href="#britannia">Britannia</a><a href="#features">Features</a>
+  </nav>
+  <a class="nav-join" href="#join">Join the server <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <details class="mobile-menu">
+   <summary aria-label="Open navigation menu"><span></span><span></span><span></span></summary>
+   <nav aria-label="Mobile navigation"><a href="#join">Join</a><a href="#world">The World</a><a href="#ship">Spawn Ship</a><a href="#portals">The Stonehenge Portals</a><a href="#britannia">Britannia</a><a href="#features">Features</a></nav>
+  </details>
+ </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+ <div class="hero-glow" aria-hidden="true"></div>
+ <div class="wrap hero-inner">
+  <div class="hero-title">
+   <div class="eyebrow"><span class="diamond"></span> Minecraft Java + Bedrock crossplay</div>
+   <h1 aria-label="XatsLand"><span>XATS</span><span class="gold">LAND</span></h1>
+   <p class="hero-tagline">Meet under <em>Saturn.</em></p>
+   <p class="hero-desc">A brand-new Minecraft world inspired by classic xat.com. Sail into XatLandia, meet your friends, and build the first city together.</p>
+  </div>
+
+  <div class="hero-art">
+   <div class="celestial">
+    <div class="astro astro-one" aria-hidden="true"></div>
+    <div class="astro astro-two" aria-hidden="true"></div>
+    <div class="astro-cross" aria-hidden="true"></div>
+    <div class="saturn saturn-hero" aria-hidden="true"><img src="assets/saturn-back.png" alt="" width="220" height="160"><img src="assets/saturn-planet.png" alt="" width="220" height="160"><img src="assets/saturn-front.png" alt="" width="220" height="160"><span class="orbit"><i></i></span></div>
+    <svg class="hero-water" viewBox="0 0 400 50" aria-hidden="true" preserveAspectRatio="none"><path d="M0 15h40v-5h60v5h50v-5h95v5h65v-5h90v35H0z" fill="#123044" opacity=".65"/><path d="M20 15h70m30 0h55m40 0h80m25 0h60M55 29h45m30 0h100m35 0h65M110 43h75m40 0h60" stroke="#4b8790" stroke-width="3"/></svg><span class="moon moon-a" aria-hidden="true"></span>
+    <span class="moon moon-b" aria-hidden="true"></span>
+    <img class="hero-ship" src="assets/ship.png" width="240" height="210" alt="" >
+   </div>
+  </div>
+
+  <div class="hero-actions" aria-label="Quick join">
+   <div class="quick quick-bedrock">
+    <div class="quick-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+    <div class="quick-info"><span class="quick-label">Bedrock <small>Phone, console &amp; Windows</small></span><code>lotion-genetic.tun.ply.gg</code><span class="quick-port">Port <b>19132</b></span></div>
+    <button type="button" class="copy copy-gold" data-copy="lotion-genetic.tun.ply.gg" data-label="Bedrock address" aria-label="Copy Bedrock address"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="1"/><path d="M16 8V4H4v12h4"/></svg><span>Copy</span></button>
+   </div>
+   <div class="quick quick-java">
+    <div class="quick-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><rect x="3" y="4" width="18" height="13"/><path d="M8 21h8M12 17v4"/></svg></div>
+    <div class="quick-info"><span class="quick-label">Java <small>PC · 1.21.4 and newer</small></span><code>lotion-prove.tun.ply.gg</code><span class="quick-port">Port <b>25565</b></span></div>
+    <button type="button" class="copy " data-copy="lotion-prove.tun.ply.gg" data-label="Java address" aria-label="Copy Java address"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="1"/><path d="M16 8V4H4v12h4"/></svg><span>Copy</span></button>
+   </div>
+  </div>
+ </div>
+ <div class="hero-landscape" aria-hidden="true">
+  <svg viewBox="0 0 1440 150" preserveAspectRatio="none" shape-rendering="crispEdges">
+   <path fill="#111a35" d="M0 90h60V70h70V55h50V40h70v25h60v20h80v-25h80V45h60v-20h65v30h70v25h75V65h80V50h70v30h65v20h75V60h65V35h80v20h65v25h65V55h75v20h55V60h90v90H0z"/>
+   <path fill="#0c142a" d="M0 110h40V95h65v-15h45v20h85v15h80v-10h90v-20h70v15h80v10h90V90h65v-15h90v25h70v10h80V95h75v-10h65v20h90v15h90V90h70v20h110v40H0z"/>
+   <path fill="#090e20" d="M0 135h70v-10h90v-8h65v18h110v-5h120v10h100v-15h90v-8h80v13h135v8h100v-18h80v-8h90v16h110v-7h100v10h100v25H0z"/>
+  </svg>
+ </div>
+</section>
+
+<div class="strip" aria-label="Server details">
+ <div class="wrap strip-inner">
+  <div><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18 5-5 5-13 0-18z"/></svg><span>New world <b>XatLandia</b></span></div>
+  <div><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><rect x="3" y="4" width="18" height="13"/><path d="M8 21h8M12 17v4"/></svg><span><b>Java + Bedrock</b> together</span></div>
+  <div><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="m12 2 3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></svg><span><b>Paper 1.21.4</b></span></div>
+  <div><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M12 2 5 10h3l-5 7h18l-5-7h3zM12 17v5"/></svg><span><b>Everything added.</b> Nothing removed.</span></div>
+ </div>
+</div>
+
+<section class="section join" id="join">
+ <div class="wrap">
+  <div class="section-head split-head">
+   <div><div class="eyebrow">01 / Connect</div><h2>Join XatsLand</h2></div>
+   <p>PC, phone, console, or Windows. Java and Bedrock players share the same server, with no client mods required.</p>
+  </div>
+  <div class="join-grid">
+   <article class="join-card bedrock">
+    <div class="card-top"><div class="platform"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg><div><h3>Bedrock Edition</h3><p>Phone, console &amp; Windows</p></div></div><span class="edition-tag">Bedrock</span></div>
+    <div class="address-box"><div><span class="field-label">Server address</span><code>lotion-genetic.tun.ply.gg</code></div><button type="button" class="copy copy-gold" data-copy="lotion-genetic.tun.ply.gg" data-label="Bedrock address" aria-label="Copy Bedrock address"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="1"/><path d="M16 8V4H4v12h4"/></svg><span>Copy</span></button></div>
+    <div class="address-box port-box"><div><span class="field-label">Port</span><code>19132</code></div><button type="button" class="copy " data-copy="19132" data-label="Bedrock port" aria-label="Copy Bedrock port"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="1"/><path d="M16 8V4H4v12h4"/></svg><span>Copy</span></button></div>
+    <ol class="steps"><li><span>Open Minecraft Bedrock and go to <b>Play → Servers</b>.</span></li><li><span>Choose <b>Add Server</b>, then enter the address and port above.</span></li><li><span>Save the server and join XatsLand.</span></li></ol>
+   </article>
+   <article class="join-card java">
+    <div class="card-top"><div class="platform"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><rect x="3" y="4" width="18" height="13"/><path d="M8 21h8M12 17v4"/></svg><div><h3>Java Edition</h3><p>Minecraft for PC</p></div></div><span class="edition-tag">1.21.4+</span></div>
+    <div class="address-box"><div><span class="field-label">Server address</span><code>lotion-prove.tun.ply.gg</code></div><button type="button" class="copy copy-gold" data-copy="lotion-prove.tun.ply.gg" data-label="Java address" aria-label="Copy Java address"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="1"/><path d="M16 8V4H4v12h4"/></svg><span>Copy</span></button></div>
+    <div class="address-box port-box"><div><span class="field-label">Port</span><code>25565 <span class="default-port">default</span></code></div><button type="button" class="copy " data-copy="25565" data-label="Java port" aria-label="Copy Java port"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="1"/><path d="M16 8V4H4v12h4"/></svg><span>Copy</span></button></div>
+    <ol class="steps"><li><span>Open Java Edition <b>1.21.4 or newer</b> (supported via ViaVersion).</span></li><li><span>Go to <b>Multiplayer → Add Server</b> and enter the address.</span></li><li><span>Save the server and join XatsLand.</span></li></ol>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="section world" id="world">
+ <div class="wrap">
+  <div class="section-head split-head">
+   <div><div class="eyebrow">02 / A new world</div><h2>The World</h2></div>
+   <p>Welcome to <strong>XatLandia</strong>, a brand-new map filled with more places to explore. Everything here is added to Minecraft. Nothing from vanilla has been removed.</p>
+  </div>
+  <div class="world-top">
+   <figure class="world-banner framed">
+    <img src="assets/world.png" alt="Illustration of a blocky landscape with forests, a tower, a river, and red canyon rocks" width="480" height="180" loading="lazy">
+    <figcaption><span class="caption-kicker">The Overworld</span><strong>Welcome to XatLandia</strong></figcaption>
+    <span class="art-tag">Illustration</span>
+   </figure>
+   <div class="additive">
+    <span class="big-number">95<span>+</span></span>
+    <h3>New Terralith biomes</h3>
+    <p>Explore far beyond familiar terrain, from tropical jungle and Bryce Canyon to the badlands.</p>
+    <div class="additive-seal"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M7 3h10l5 6-10 12L2 9zM2 9h20M7 3l5 18 5-18"/></svg><span><b>Purely additive</b>Every vanilla biome and structure stays.</span></div>
+   </div>
+  </div>
+
+  <div class="pack-grid">
+   <article class="pack"><div class="pack-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M12 2 5 10h3l-5 7h18l-5-7h3zM12 17v5"/></svg></div><div><h3>Terralith</h3><p>95+ new biomes to discover.</p></div></article><article class="pack"><div class="pack-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 5h18v15H3zM3 11h18M11 9h2v5h-2z"/></svg></div><div><h3>Dungeons and Taverns</h3><p>New dungeons and taverns.</p></div></article><article class="pack"><div class="pack-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 21V8h3V4h3v4h6V4h3v4h3v13zM10 21v-6h4v6M3 12h18"/></svg></div><div><h3>Structory</h3><p>Additional structures across the world.</p></div></article><article class="pack"><div class="pack-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M2 8 12 3l10 5zM5 11v8M10 11v8M14 11v8M19 11v8M3 21h18"/></svg></div><div><h3>Structory: Towers</h3><p>Additional towers to explore.</p></div></article><article class="pack"><div class="pack-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M2 8c3-3 5 3 8 0s5 3 8 0 3 0 4 0M2 14c3-3 5 3 8 0s5 3 8 0 3 0 4 0M2 20c3-3 5 3 8 0s5 3 8 0 3 0 4 0"/></svg></div><div><h3>Tidal Towns</h3><p>Included in the new XatLandia world.</p></div></article><article class="pack"><div class="pack-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m16 8-2 6-6 2 2-6z"/></svg></div><div><h3>Explorify</h3><p>More structures waiting beyond spawn.</p></div></article>
+  </div>
+
+  <div class="dimensions">
+   <article class="dimension nether"><div class="dimension-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M13 2c1 6 6 7 6 13a7 7 0 0 1-14 0c0-4 3-7 4-8 0 4 2 4 2 4s2-5 2-9z"/></svg></div><div><span>The Nether</span><h3>Incendium</h3><p>Additional Nether biomes and structures.</p></div><div class="dimension-blocks" aria-hidden="true"></div></article>
+   <article class="dimension end"><div class="dimension-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="m12 2 3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></svg></div><div><span>The End</span><h3>Nullscape</h3><p>Additional End biomes and structures.</p></div><div class="dimension-blocks" aria-hidden="true"></div></article>
+  </div>
+
+  <div class="nearby">
+   <h3>Near spawn</h3>
+   <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M5 22V3h14v19M9 22V7h6v15M3 22h18"/></svg> Ancient City</li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 21V8h3V4h3v4h6V4h3v4h3v13zM10 21v-6h4v6M3 12h18"/></svg> Trial Chambers</li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="m3 5 6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15M15 6v15"/></svg> Bryce Canyon</li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M13 2c1 6 6 7 6 13a7 7 0 0 1-14 0c0-4 3-7 4-8 0 4 2 4 2 4s2-5 2-9z"/></svg> Badlands</li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M12 2 5 10h3l-5 7h18l-5-7h3zM12 17v5"/></svg> Tropical jungle</li></ul>
+  </div>
+ </div>
+</section>
+
+<section class="section ship-section" id="ship">
+ <div class="wrap">
+  <div class="section-head split-head">
+   <div><div class="eyebrow">03 / Your arrival</div><h2>Spawn Ship</h2></div>
+   <div class="status"><i></i> Being built now</div>
+  </div>
+  <div class="ship-grid">
+   <figure class="scene-frame framed">
+    <div class="bay-art">
+     <img src="assets/bay.png" width="480" height="270" alt="Illustration of the Spawn Ship anchored in a tropical bay beneath Saturn" loading="lazy">
+    </div>
+    <figcaption><span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M12 3v14M12 4l7 10h-7M10 6l-5 8h5M3 16h18l-4 5H7z"/></svg> Spawn Ship</span><span>Warm coral-reef bay</span></figcaption>
+   </figure>
+   <div class="ship-copy">
+    <h3>All aboard.<br><span>Look up.</span></h3>
+    <p>You’ll arrive on a great ship anchored in a warm coral-reef bay, with a giant Saturn floating overhead. Everyone who can help you get started is aboard.</p>
+    <div class="crew-heading"><span>Meet the crew</span><span>8 guides</span></div>
+    <ul class="crew">
+    <li><span class="crew-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 5c4-1 7 0 9 2 2-2 5-3 9-2v15c-4-1-7 0-9 2-2-2-5-3-9-2zM12 7v15"/></svg></span>Storyteller</li><li><span class="crew-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m16 8-2 6-6 2 2-6z"/></svg></span>XatsLand Guide</li><li><span class="crew-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 11 12 3l9 8M5 10v11h14V10M10 21v-7h4v7"/></svg></span>Town Steward</li><li><span class="crew-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 8c5-5 12-6 18 0M12 5l-8 16M18 5l3 8"/></svg></span>Jobs & Skills</li><li><span class="crew-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M5 22V3M5 4h14l-3 5 3 5H5"/></svg></span>Frontier Scout</li><li><span class="crew-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M5 22V3h14v19M9 22V7h6v15M3 22h18"/></svg></span>Portal Keeper</li><li><span class="crew-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M20 3C9 3 4 8 5 15c1 5 8 5 11 1s4-9 4-13zM4 21 15 10"/></svg></span>Farmkeeper</li><li><span class="crew-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="m12 2 3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></svg></span>Saturn</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section portals-section" id="portals">
+ <div class="wrap">
+  <div class="section-head split-head">
+   <div><div class="eyebrow">04 / A short walk inland</div><h2>The Stonehenge Portals</h2></div>
+   <div class="status"><i></i> Being built now</div>
+  </div>
+  <div class="portal-layout">
+   <figure class="scene-frame framed stone-frame">
+    <img src="assets/stonehenge.png" width="400" height="260" alt="Illustration of five glowing portals set between standing stones" loading="lazy">
+    <figcaption><span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M5 22V3h14v19M9 22V7h6v15M3 22h18"/></svg> The starter circle</span><span>Five portals</span></figcaption>
+   </figure>
+   <div class="portal-copy">
+    <h3>Five portals.<br><span>One stone circle.</span></h3>
+    <p>A short walk inland from the ship, a ring of standing stones holds the starter portals. An NPC beside each portal explains where it leads.</p>
+    <div class="city-note"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 11 12 3l9 8M5 10v11h14V10M10 21v-7h4v7"/></svg><div><b>The heart of the first city</b><p>Players will build XatLandia’s first city around the Stonehenge.</p></div></div>
+   </div>
+  </div>
+  <div class="portal-grid">
+   <article class="portal-card green"><div class="portal-arch"><div class="portal-inner"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M12 2 5 10h3l-5 7h18l-5-7h3zM12 17v5"/></svg></div></div><span class="portal-num">Portal 01</span><h3>The Frontier</h3></article><article class="portal-card purple"><div class="portal-arch"><div class="portal-inner"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 5c4-1 7 0 9 2 2-2 5-3 9-2v15c-4-1-7 0-9 2-2-2-5-3-9-2zM12 7v15"/></svg></div></div><span class="portal-num">Portal 02</span><h3>Story world</h3></article><article class="portal-card pink"><div class="portal-arch"><div class="portal-inner"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="m12 2 3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></svg></div></div><span class="portal-num">Portal 03</span><h3>Disney world</h3></article><article class="portal-card blue"><div class="portal-arch"><div class="portal-inner"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M2 8 12 3l10 5zM5 11v8M10 11v8M14 11v8M19 11v8M3 21h18"/></svg></div></div><span class="portal-num">Portal 04</span><h3>Rome</h3></article><article class="portal-card orange"><div class="portal-arch"><div class="portal-inner"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M13 2c1 6 6 7 6 13a7 7 0 0 1-14 0c0-4 3-7 4-8 0 4 2 4 2 4s2-5 2-9z"/></svg></div></div><span class="portal-num">Portal 05</span><h3>The Nether</h3></article>
+  </div>
+ </div>
+</section>
+
+<section class="section britannia" id="britannia">
+ <div class="wrap">
+  <div class="section-head split-head">
+   <div><div class="eyebrow">05 / The first player town</div><h2>Britannia</h2></div>
+   <div class="brit-stamp"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M5 22V3M5 4h14l-3 5 3 5H5"/></svg> Founded town</div>
+  </div>
+  <div class="brit-grid">
+   <div class="brit-copy">
+    <div class="crest" aria-hidden="true"><svg viewBox="0 0 80 92" fill="none"><path d="M40 3 73 15v34c0 21-15 32-33 40C22 81 7 70 7 49V15z" fill="#153c3b" stroke="#8d6031" stroke-width="3"/><path d="M40 11 65 21v27c0 16-11 25-25 32-14-7-25-16-25-32V21z" stroke="#d9b77e" stroke-width="1.5"/><path d="M23 49V30h8v8h5v-8h8v8h5v-8h8v25H23z" fill="#edc982"/><path d="M36 55V43h8v12" fill="#153c3b"/></svg></div>
+    <h3>The first town<br>in a new world.</h3>
+    <p>Britannia, XatsLand’s first player town, was founded by <strong>sniffybike2632</strong>. The town has moved into XatLandia and stands inland, just past the Stonehenge.</p>
+    <div class="founder"><span>Founded by</span><b>sniffybike2632</b></div>
+   </div>
+   <figure class="brit-art"><img src="assets/britannia.png" width="320" height="240" alt="Illustration representing a Minecraft town at dusk" loading="lazy"><figcaption>Illustration of a player town</figcaption></figure>
+  </div>
+  <div class="route" aria-label="The route from spawn inland">
+   <div class="route-item"><span class="route-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M12 3v14M12 4l7 10h-7M10 6l-5 8h5M3 16h18l-4 5H7z"/></svg></span><div><span>01 · Arrive</span><b>Spawn Ship</b></div></div>
+   <div class="route-line" aria-hidden="true"></div>
+   <div class="route-item"><span class="route-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M5 22V3h14v19M9 22V7h6v15M3 22h18"/></svg></span><div><span>02 · Walk inland</span><b>The Stonehenge</b></div></div>
+   <div class="route-line" aria-hidden="true"></div>
+   <div class="route-item"><span class="route-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 11 12 3l9 8M5 10v11h14V10M10 21v-7h4v7"/></svg></span><div><span>03 · Continue past the ring</span><b>Britannia</b></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="section features-section" id="features">
+ <div class="wrap">
+  <div class="section-head split-head">
+   <div><div class="eyebrow">06 / Life on the server</div><h2>Server Features</h2></div>
+   <p>Build a town, learn new skills, raise a pet, or head into a dungeon. There’s more to do between adventures, too.</p>
+  </div>
+  <div class="features-grid">
+   <article class="feature gold"><div class="feature-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 21V8h3V4h3v4h6V4h3v4h3v13zM10 21v-6h4v6M3 12h18"/></svg></div><div><h3>Towny towns</h3><p>Create and join towns with other players.</p></div></article><article class="feature teal"><div class="feature-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M7 3h10l5 6-10 12L2 9zM2 9h20M7 3l5 18 5-18"/></svg></div><div><h3>Slimefun</h3><p>Explore Slimefun crafting and progression.</p></div></article><article class="feature orange"><div class="feature-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 8c5-5 12-6 18 0M12 5l-8 16M18 5l3 8"/></svg></div><div><h3>AuraSkills & Jobs</h3><p>Train your skills and take on jobs as you play.</p></div></article><article class="feature red"><div class="feature-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M14 4l6-1-1 6-9 9-5-5zM4 12l8 8M3 21l4-4"/></svg></div><div><h3>EliteMobs dungeons</h3><p>Face tougher enemies in custom dungeons.</p></div></article><article class="feature green"><div class="feature-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M8 16c0-4 3-7 4-7s4 3 4 7c0 4-3 2-4 2s-4 2-4-2zM4 9h2v3H4zM8 4h2v3H8zM14 4h2v3h-2zM18 9h2v3h-2z"/></svg></div><div><h3>MyPet</h3><p>Tame pets and level them up alongside you.</p></div></article><article class="feature red"><div class="feature-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12z"/></svg></div><div><h3>Blood Moons & storms</h3><p>Stormy weather and Blood Moons change the mood of the world.</p></div></article><article class="feature blue"><div class="feature-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M12 2v20M3 7l18 10M3 17 21 7M9 4l3 3 3-3M9 20l3-3 3 3"/></svg></div><div><h3>Seasons</h3><p>Experience the changing seasons of XatLandia.</p></div></article><article class="feature purple"><div class="feature-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 11 12 3l9 8M5 10v11h14V10M10 21v-7h4v7"/></svg></div><div><h3>Hearthstone</h3><p>Use the Hearthstone item to teleport.</p></div></article><article class="feature gold"><div class="feature-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="m13 6 5-3 4 5-4 4-5-4M12 8 3 19l2 2 10-12"/></svg></div><div><h3>Vein Miner</h3><p>Mine veins of blocks with Vein Miner.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="final">
+ <div class="wrap final-inner">
+  <div class="saturn saturn-final" aria-hidden="true"><img src="assets/saturn-back.png" alt="" width="220" height="160"><img src="assets/saturn-planet.png" alt="" width="220" height="160"><img src="assets/saturn-front.png" alt="" width="220" height="160"><span class="orbit"><i></i></span></div>
+  <div><div class="eyebrow">Java + Bedrock crossplay</div><h2>See you in XatLandia.</h2><p>Grab the server address and come find your place in the new world.</p></div>
+  <a class="button-main" href="#join">Get server address <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+ </div>
+</section>
+</main>
+
+<footer class="footer">
+ <div class="wrap">
+  <div class="footer-top">
+   <a class="brand" href="#top"><img src="assets/saturn.png" width="44" height="32" alt=""><span>XATS<span class="gold">LAND</span></span></a>
+   <p>A Minecraft server inspired by classic xat.com.</p>
+   <a class="backtop" href="#top">Back to top ↑</a>
+  </div>
+  <div class="footer-bottom"><p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p><p>Illustrations are artistic impressions of the world.</p></div>
+ </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
