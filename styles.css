@@ -519,3 +519,7 @@ h1 .gold{color:#f5c878;text-shadow:0 4px 0 #b87538,0 8px 0 #75452e,0 12px 0 #302
  .pack-grid{grid-template-columns:1fr}
  .pack{flex-direction:row;align-items:center}
 }
+@media(min-width:1201px){
+ h1{font-size:clamp(100px,9.65vw,160px)}
+}
+.hero-water{bottom:7px;height:36px;mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent)}
